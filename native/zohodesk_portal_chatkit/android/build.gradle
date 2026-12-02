@@ -56,5 +56,5 @@ kotlin {
 }
 
 dependencies {
-    implementation "com.zoho.desk:asap-chatkit:5.0.0_BETA_05"
+    implementation "com.zoho.desk:asap-chatkit:5.0.0_BETA_07"
 }

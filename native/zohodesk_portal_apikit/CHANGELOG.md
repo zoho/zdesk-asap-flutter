@@ -2,6 +2,10 @@
 
 ASAP SDK apikit flutter plugin
 
+# 3.0.1
+
+- Integrated the latest version of the Android ASAP SDK 5.0.0_BETA_07.
+
 # 3.0.0
 
 - Upgraded Kotlin version to 2.3.21.

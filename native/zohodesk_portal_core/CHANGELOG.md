@@ -2,9 +2,9 @@
 
 ASAP SDK Portal Core flutter plugin
 
-# 3.0.1
+# 3.0.2
 
-- Integrated the latest version of the Android ASAP SDK 5.0.0_BETA_07.
+- Integrated the latest version of the Android ASAP SDK 5.0.3.
 
 # 3.0.0
 

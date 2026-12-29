@@ -56,5 +56,5 @@ kotlin {
 }
 
 dependencies {
-    implementation "com.zoho.desk:asap-kb:5.0.3"
+    implementation "com.zoho.desk:asap-kb:5.0.4"
 }

@@ -2,6 +2,10 @@
 
 ASAP SDK Portal Submit Ticket flutter plugin
 
+# 3.0.3
+
+- Integrated the latest version of the Android ASAP SDK 5.0.4.
+
 # 3.0.2
 
 - Integrated the latest version of the Android ASAP SDK 5.0.3.
